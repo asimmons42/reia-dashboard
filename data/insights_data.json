@@ -1,48 +1,48 @@
 {
-  "updated": "2026-12-02T12:02:28.070083+00:00",
+  "updated": "2027-01-01T21:04:40.882951+00:00",
   "cards": [
     {
-      "title": "Best Cash-Flow Markets for Buy-and-Hold Investors",
-      "body": "Midwest metros continue to dominate cash-flow rankings in 2026 for buy-and-hold investors. Cleveland leads the pack: it offers the highest rent-yield ratio of any major U.S. metro, with gross yields above 11% and median purchase prices near $105,000, meaning positive cash flow is achievable from day one. Indianapolis combines Midwest affordability with a logistics-driven job base, delivering gross yields around 9.1% and strong long-term appreciation potential in suburban pockets. Toledo, Memphis, Kansas City, and Birmingham round out the top tier, with net yields between 7% and 10% and low entry costs that make debt service manageable even at current interest rates. Sunbelt markets such as Dallas and Nashville can offer 6\u20139% cash-on-cash returns but typically require a longer hold horizon to realize appreciation gains that offset thinner initial yields. For a New Jersey investor seeking immediate monthly income, the Midwest and select Rust Belt cities remain the clearest entry point.",
+      "title": "Best Cash-Flow Rental Markets (2027)",
+      "body": "As of early 2027, the top cash-flow markets for buy-and-hold investors continue to be concentrated in the Midwest and Mid-South. Cleveland leads with gross yields above 11% on a median purchase price near $140,000, Memphis follows at over 10% gross yield with a median near $175,000, and Indianapolis rounds out the top three at roughly 9.1% gross yield with a median near $235,000. Indianapolis notably led the entire nation in single-family rent growth at 4.1% year over year through mid-2026, according to Yardi Matrix data. Birmingham, Alabama also stands out with cap rates between 7.5% and 9%, low entry prices, and strong rent-to-price ratios. For investors willing to accept thinner initial yields in exchange for appreciation upside, Sun Belt metros like Columbus, Ohio and Charlotte, North Carolina offer population-driven rental demand. Pure cash-flow seekers should focus on the Rust Belt and Mid-South, while investors playing a total-return strategy have more options in the growing Sun Belt corridor.",
       "sources": [
-        "Landlord Studio",
-        "Norada Real Estate",
+        "Atoriz",
         "PropilotApp",
         "Empowered Investor",
-        "Sistar Mortgage"
+        "XREI",
+        "RealWealth"
       ]
     },
     {
-      "title": "Creative Financing Landscape in 2026",
-      "body": "Creative financing has become a primary portfolio-scaling tool in 2026 as conventional underwriting remains restrictive. DSCR loans are now the dominant vehicle for rental investors, with lenders generally requiring a minimum debt-service coverage ratio of 1.20 and down payments of 20\u201325%; they allow closing in an LLC, which provides asset protection that conventional loans typically do not. Subject-to acquisitions are attracting renewed interest because many sellers still carry mortgages originated in the 2020\u20132021 low-rate era, allowing a buyer to inherit a 3\u20134% rate while leaving the original loan in the seller's name. Seller financing closes in as little as 10\u201321 days versus 30\u201345 for bank loans, and sellers who own properties free and clear increasingly accept it as a way to generate passive income. Lease options remain viable but are generally incompatible with DSCR loan financing if the investor intends to refinance later. All subject-to and seller-financing structures carry legal risk and should be reviewed by a real estate attorney before closing.",
+      "title": "Creative Financing for Investors (2027)",
+      "body": "Creative financing remains highly active in 2027, driven largely by the persistent gap between legacy low-rate mortgages and current conventional loan rates. Subject-to deals allow investors to inherit an existing mortgage at rates as low as 3.2% while new loans price around 7%, making seller motivation the key variable. Seller financing closes in roughly 10 to 21 days versus 30 to 45 for a bank loan, and works best when a seller owns free and clear and wants income over time. DSCR loans have become a mainstream investor tool, qualifying borrowers based on property income rather than personal income, with most lenders requiring a debt-service coverage ratio of at least 1.20. Experienced investors frequently stack structures, for example buying subject-to an existing low-rate mortgage, using private money for rehab, then refinancing into a 30-year DSCR loan after stabilization. Legally, subject-to transactions require full disclosure of the due-on-sale risk, and seller financing must comply with Dodd-Frank safe-harbor provisions, so a real estate attorney is considered mandatory before executing either structure.",
       "sources": [
-        "TIK Properties",
-        "Lagrandexpo",
+        "SellToHomePros",
+        "FreeDealCalc",
         "DSCR Capital Partners",
-        "Selltohomepros",
-        "Uncle Kam"
+        "SimsVentures",
+        "Rod Khleif"
       ]
     },
     {
-      "title": "Best Practices for Remote Out-of-State Management",
-      "body": "Successful remote ownership in 2026 runs on systems rather than reaction. The core stack consists of a property management software platform that handles rent collection, maintenance requests, and financial reporting in real time; a vetted local vendor network covering handyman, plumbing, HVAC, and make-ready services; and a trusted licensed property manager, particularly for portfolios beyond two properties. Tenant screening should be more rigorous for remote owners than for local landlords, with written income, credit, background, and rental-history criteria set in advance to maintain fair-housing compliance. Quarterly photo inspections or tenant-submitted condition documentation serve as the primary visibility tool in place of physical walkthroughs. Remote owners should also maintain a cash reserve equal to roughly six months of carrying costs, as distance tends to slow the response to vacancy and emergency repairs. Out-of-state owners must also register a foreign LLC, file state income taxes in each state where rent is collected, and obtain any required local rental licenses.",
+      "title": "Remote Rental Management Best Practices",
+      "body": "Successfully managing out-of-state rentals in 2027 depends on systems rather than individual effort. The foundation is a vetted local property management company, ideally one that already serves remote owners, with a transparent software portal giving the owner real-time visibility into occupancy, rent payments, and maintenance requests. Investors should interview at least three management candidates, check references from current out-of-state clients, and set a written maintenance approval threshold \u2014 typically allowing managers to authorize repairs up to $300 without owner contact. Smart home devices such as digital locks, remote thermostats, and security cameras add a technology layer for owners who self-manage. Rigorous upfront tenant screening \u2014 including credit, income verification, rental history, and eviction records \u2014 matters even more at a distance because vacancies and problem tenants are harder to address remotely. Most practitioners recommend holding six months of carrying costs in liquid reserves to cover simultaneous vacancies or capital repairs, and structuring the rental in a state-registered LLC to limit liability across state lines.",
       "sources": [
-        "Pickspace",
         "Empowered Investor",
-        "SRQ Properties",
-        "Morgan Property Solutions",
-        "Perfect Tenant Innovation"
+        "PropilotApp",
+        "Real Property Management",
+        "Perfect Tenant Innovation",
+        "SRQ Properties"
       ]
     },
     {
-      "title": "Landlord-Tenant Law Friendliness by State",
-      "body": "A landlord-friendly state offers four measurable advantages: short notice periods before an eviction can be filed, statewide preemption of local rent control, flexible or uncapped security deposit rules, and low effective property tax rates. In 2026, Texas, Florida, Indiana, Alabama, Georgia, Arizona, Ohio, North Carolina, Oklahoma, and Arkansas consistently appear at the top of these rankings. Texas requires only a three-day notice to vacate, bans local rent control, and sets no statutory cap on security deposits. Indiana is frequently ranked the single most favorable state overall for landlords. Alabama adds the second-lowest property tax rate in the country at roughly 0.40%, pairing it with no rent control and a short eviction notice period. By contrast, California, Oregon, New York, New Jersey, and Maryland are among the most tenant-favorable states, capping rents and extending eviction timelines, which is a key reason coastal markets rarely produce the cash flow their gross rents suggest. For a New Jersey-based investor expanding out of state, targeting a landlord-friendly state materially reduces legal risk and carrying costs during vacancies or non-payment situations.",
+      "title": "Landlord-Tenant Law by State (2027)",
+      "body": "The legal environment for landlords varies dramatically by state and directly affects underwriting risk, eviction timelines, and long-term cash-flow reliability. Texas is consistently ranked the most landlord-friendly state, requiring only a three-day notice to vacate for nonpayment, banning local rent control entirely, and setting no statutory cap on security deposits. Florida mirrors that three-day notice standard and preempts local rent control in most situations. Ohio, a top cash-flow market, pairs that investment appeal with landlord-friendly law, allowing a three-day eviction notice \u2014 one of the fastest timelines in the Midwest \u2014 no security deposit cap, and no statewide rent control. Indiana and Alabama are also strong performers on legal friendliness, both featuring low property taxes, no rent caps, and streamlined eviction processes. By contrast, New York imposes strict rent control, a 14-day eviction notice, and extensive tenant protections, making it among the least favorable for investors. California adds statewide rent control and a complex, costly eviction process. For a New Jersey-based investor expanding out of state, prioritizing states where rent control is banned at the state level and eviction timelines are short meaningfully reduces downside risk in a long-hold strategy.",
       "sources": [
-        "Lineage HQ",
+        "Landlord Studio",
         "PropertyReach",
-        "Managecasa",
-        "KT Rents",
-        "Truss Financial Group",
+        "RealWealth",
+        "LeaseRunner",
+        "CashFlowRentals",
         "Rent to Retirement"
       ]
     }
